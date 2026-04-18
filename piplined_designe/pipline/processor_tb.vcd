@@ -1,0 +1,499 @@
+$date
+Wed Dec 31 16:02:12 2025
+$end
+$version
+Aldec HDL Simulator Version 15.0.261
+$end
+$timescale
+1 ps
+$end
+
+$scope module tb_test $end
+$var reg 1 ! clk $end
+$var reg 1 " reset $end
+$var integer 32 # cycle_count $end
+$var integer 32 $ errors $end
+
+$scope module DUT $end
+
+$scope module PCU $end
+$var reg 32 % PC [31:0] $end
+$upscope $end
+
+
+$scope module IMEM $end
+$var reg 32 & RD [31:0] $end
+
+$scope begin 0unnblk $end
+$var integer 32 ' i $end
+$upscope $end
+
+$upscope $end
+
+
+$scope module IFID $end
+$var reg 32 ( PC_out [31:0] $end
+$var reg 32 ) PCplus1_out [31:0] $end
+$var reg 32 * Instr_out [31:0] $end
+$upscope $end
+
+
+$scope module RBsel $end
+$var parameter 32 + WIDTH [31:0] $end
+$upscope $end
+
+
+$scope module RF $end
+$var integer 32 , i $end
+$upscope $end
+
+
+$scope module CU $end
+$var reg 2 - PCsrc [1:0] $end
+$var reg 1 . RegDest $end
+$var reg 1 / RegReadB $end
+$var reg 1 0 RegWrite $end
+$var reg 1 1 DataWrite $end
+$var reg 1 2 ALUSrc2 $end
+$var reg 3 3 ALUop [2:0] $end
+$var reg 1 4 MemRd $end
+$var reg 1 5 MemWR $end
+$var reg 1 6 WBdata $end
+$var reg 1 7 EXTIN $end
+$var reg 1 8 ExtOp $end
+$var reg 1 9 kill $end
+$upscope $end
+
+
+$scope module EXT $end
+$var reg 32 : ImmExt [31:0] $end
+$upscope $end
+
+
+$scope module RWsel $end
+$var parameter 32 ; WIDTH [31:0] $end
+$upscope $end
+
+
+$scope module HU $end
+$var reg 1 < stall $end
+$upscope $end
+
+
+$scope module IDEX $end
+$var reg 32 = PC_out [31:0] $end
+$var reg 32 > PCplus1_out [31:0] $end
+$var reg 32 ? BusA_out [31:0] $end
+$var reg 32 @ BusB_out [31:0] $end
+$var reg 32 A ImmExt_out [31:0] $end
+$var reg 32 B Offset_out [31:0] $end
+$var reg 5 C Rs_out [4:0] $end
+$var reg 5 D Rt_out [4:0] $end
+$var reg 5 E Rd_out [4:0] $end
+$var reg 1 F DataWrite_out $end
+$var reg 1 G RegWrite_out $end
+$var reg 1 H MemRead_out $end
+$var reg 1 I MemWrite_out $end
+$var reg 1 J WBdata_out $end
+$var reg 1 K ALUSrc_out $end
+$var reg 3 L ALUOp_out [2:0] $end
+$var reg 2 M PCsrc_out [1:0] $end
+$var reg 1 N kill_out $end
+$upscope $end
+
+
+$scope module FU $end
+$var reg 2 O ForwardA [1:0] $end
+$var reg 2 P ForwardB [1:0] $end
+$upscope $end
+
+
+$scope module ALUSrcMux $end
+$var parameter 32 Q WIDTH [31:0] $end
+$upscope $end
+
+
+$scope module FMUXA $end
+$var reg 32 R out [31:0] $end
+$upscope $end
+
+
+$scope module FMUXB $end
+$var reg 32 S out [31:0] $end
+$upscope $end
+
+
+$scope module ALUu $end
+$var reg 32 T ALU_result [31:0] $end
+$upscope $end
+
+
+$scope module EXMEM $end
+$var reg 32 U ALUresult_out [31:0] $end
+$var reg 32 V BusB_out [31:0] $end
+$var reg 32 W PCplus1_out [31:0] $end
+$var reg 5 X Rd_out [4:0] $end
+$var reg 1 Y DataWrite_out $end
+$var reg 1 Z RegWrite_out $end
+$var reg 1 [ MemRead_out $end
+$var reg 1 \ MemWrite_out $end
+$var reg 1 ] WBdata_out $end
+$upscope $end
+
+
+$scope module DMEM $end
+$var reg 32 ^ Data_out [31:0] $end
+
+$scope begin 0unnblk $end
+$var integer 32 _ i $end
+$upscope $end
+
+$upscope $end
+
+
+$scope module WBMux $end
+$var parameter 32 ` WIDTH [31:0] $end
+$upscope $end
+
+
+$scope module MEMWB $end
+$var reg 32 a Data_out [31:0] $end
+$var reg 32 b PCplus1_out [31:0] $end
+$var reg 5 c Rd_out [4:0] $end
+$var reg 1 d RegWrite_out $end
+$var reg 1 e DataWrite_out $end
+$upscope $end
+
+
+$scope module BusWMux $end
+$var parameter 32 f WIDTH [31:0] $end
+$upscope $end
+
+$upscope $end
+
+
+$scope task display_registers $end
+$var integer 32 g i $end
+$upscope $end
+
+
+$scope task display_memory $end
+$var integer 32 h i $end
+$upscope $end
+
+
+$scope task check_register $end
+$var reg 5 i reg_num [4:0] $end
+$var reg 32 j expected [31:0] $end
+$var reg 256 k desc [255:0] $end
+$var reg 32 l actual [31:0] $end
+$upscope $end
+
+
+$scope task check_memory $end
+$var reg 32 m addr [31:0] $end
+$var reg 32 n expected [31:0] $end
+$var reg 256 o desc [255:0] $end
+$var reg 32 p actual [31:0] $end
+$upscope $end
+
+$upscope $end
+
+$enddefinitions $end
+$dumpvars
+0!
+1"
+b0 #
+b0 $
+b101 +
+b101 ;
+b100000 Q
+b100000 `
+b100000 f
+bx g
+bx h
+bx i
+bx j
+bx k
+bx l
+bx m
+bx n
+bx o
+bx p
+$end
+#5000
+1!
+#10000
+0!
+#15000
+1!
+#20000
+0!
+#25000
+1!
+0"
+#30000
+0!
+#35000
+1!
+#40000
+0!
+#45000
+1!
+b1 #
+#50000
+0!
+#55000
+1!
+b10 #
+#60000
+0!
+#65000
+1!
+b11 #
+#70000
+0!
+#75000
+1!
+b100 #
+#80000
+0!
+#85000
+1!
+b101 #
+#90000
+0!
+#95000
+1!
+b110 #
+#100000
+0!
+#105000
+1!
+b111 #
+#110000
+0!
+#115000
+1!
+b1000 #
+#120000
+0!
+#125000
+1!
+b1001 #
+#130000
+0!
+#135000
+1!
+b1010 #
+#140000
+0!
+#145000
+1!
+b1011 #
+#150000
+0!
+#155000
+1!
+b1100 #
+#160000
+0!
+#165000
+1!
+b1101 #
+#170000
+0!
+#175000
+1!
+b1110 #
+#180000
+0!
+#185000
+1!
+b1111 #
+#190000
+0!
+#195000
+1!
+b10000 #
+#200000
+0!
+#205000
+1!
+b10001 #
+#210000
+0!
+#215000
+1!
+b10010 #
+#220000
+0!
+#225000
+1!
+b10011 #
+#230000
+0!
+#235000
+1!
+b10100 #
+#240000
+0!
+#245000
+1!
+b10101 #
+#250000
+0!
+#255000
+1!
+b10110 #
+#260000
+0!
+#265000
+1!
+b10111 #
+#270000
+0!
+#275000
+1!
+b11000 #
+#280000
+0!
+#285000
+1!
+b11001 #
+#290000
+0!
+#295000
+1!
+b11010 #
+#300000
+0!
+#305000
+1!
+b11011 #
+#310000
+0!
+#315000
+1!
+b11100 #
+#320000
+0!
+#325000
+1!
+b11101 #
+#330000
+0!
+#335000
+1!
+b11110 #
+#340000
+0!
+#345000
+1!
+b11111 #
+#350000
+0!
+#355000
+1!
+b100000 #
+#360000
+0!
+#365000
+1!
+b100001 #
+#370000
+0!
+#375000
+1!
+b100010 #
+#380000
+0!
+#385000
+1!
+b100011 #
+#390000
+0!
+#395000
+1!
+b100100 #
+#400000
+0!
+#405000
+1!
+b100101 #
+#410000
+0!
+#415000
+1!
+b100110 #
+#420000
+0!
+#425000
+1!
+b100111 #
+#430000
+0!
+#435000
+1!
+b101000 #
+#440000
+0!
+#445000
+1!
+b101001 #
+#450000
+0!
+#455000
+1!
+b101010 #
+#460000
+0!
+#465000
+1!
+b101011 #
+#470000
+0!
+#475000
+1!
+b101100 #
+#480000
+0!
+#485000
+1!
+b101101 #
+#490000
+0!
+#495000
+1!
+b101110 #
+#500000
+0!
+#505000
+1!
+b101111 #
+#510000
+0!
+#515000
+1!
+b110000 #
+#520000
+0!
+#525000
+1!
+b110001 #
+#530000
+0!
+#535000
+1!
+b110010 #
+b100000 g
+b10000 h
+b10000 i
+b10010110 j
+b10000010100010001000100010010010010000001010010001100010011011000111101010100100011000100110101001010110011010100110000 k
+b0 l
+b1011 $
+b1 m
+b10010110 n
+b10100110101011100100000001000000010000001001101011001010110110101011011001100010101110100111101010100100011000100110110 o
+b0 p

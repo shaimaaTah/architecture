@@ -1,0 +1,33 @@
+Active-HDL 15.0.261.9132 2026-01-01 03:48:22
+
+Elaboration top modules:
+Verilog Module                tb_test
+
+
+-------------------------------------------------------------------------------------------
+Verilog Module          | Library | Info | Compiler Version          | Compilation Options
+-------------------------------------------------------------------------------------------
+tb_test                 | pipline |      | 15.0.261.9132 (Windows64) | -O2 -sv2k17
+pipline_top             | pipline |      | 15.0.261.9132 (Windows64) | -O2 -sv2k17
+pc_counter              | pipline |      | 15.0.261.9132 (Windows64) | -O2 -sv2k17
+InstructionMemory       | pipline |      | 15.0.261.9132 (Windows64) | -O2 -sv2k17
+IF_ID                   | pipline |      | 15.0.261.9132 (Windows64) | -O2 -sv2k17
+control_unit            | pipline |      | 15.0.261.9132 (Windows64) | -O2 -sv2k17
+Extender                | pipline |      | 15.0.261.9132 (Windows64) | -O2 -sv2k17
+mux2x1                  | pipline |      | 15.0.261.9132 (Windows64) | -O2 -sv2k17
+RegisterFile            | pipline |      | 15.0.261.9132 (Windows64) | -O2 -sv2k17
+hazard_unit             | pipline |      | 15.0.261.9132 (Windows64) | -O2 -sv2k17
+ID_EX                   | pipline |      | 15.0.261.9132 (Windows64) | -O2 -sv2k17
+forwarding_unit         | pipline |      | 15.0.261.9132 (Windows64) | -O2 -sv2k17
+pcmux                   | pipline |      | 15.0.261.9132 (Windows64) | -O2 -sv2k17
+ALU                     | pipline |      | 15.0.261.9132 (Windows64) | -O2 -sv2k17
+EX_MEM                  | pipline |      | 15.0.261.9132 (Windows64) | -O2 -sv2k17
+DataMemory              | pipline |      | 15.0.261.9132 (Windows64) | -O2 -sv2k17
+MEM_WB                  | pipline |      | 15.0.261.9132 (Windows64) | -O2 -sv2k17
+-------------------------------------------------------------------------------------------
+
+-------------------------------------------------------------------------------------------
+Library                 | Comment
+-------------------------------------------------------------------------------------------
+pipline                 | None
+-------------------------------------------------------------------------------------------

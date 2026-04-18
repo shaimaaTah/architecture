@@ -1,0 +1,349 @@
+$date
+Wed Dec 31 03:22:30 2025
+$end
+$version
+Aldec HDL Simulator Version 15.0.261
+$end
+$timescale
+1 ps
+$end
+
+$scope module tb_test $end
+$var reg 1 ! clk $end
+$var reg 1 " reset $end
+$var integer 32 # cyc $end
+
+$scope module dut $end
+
+$scope module PCU $end
+$var reg 32 $ PC [31:0] $end
+$upscope $end
+
+
+$scope module IMEM $end
+$var reg 32 % RD [31:0] $end
+
+$scope begin 0unnblk $end
+$var integer 32 & i $end
+$upscope $end
+
+$upscope $end
+
+
+$scope module IFID $end
+$var reg 32 ' PC_out [31:0] $end
+$var reg 32 ( PCplus1_out [31:0] $end
+$var reg 32 ) Instr_out [31:0] $end
+$var parameter 32 * NOP [31:0] $end
+$upscope $end
+
+
+$scope module RF $end
+$var reg 32 + BusA [31:0] $end
+$var reg 32 , BusB [31:0] $end
+$var reg 32 - Busb [31:0] $end
+$var integer 32 . i $end
+$upscope $end
+
+
+$scope module CU $end
+$var reg 2 / PCsrc [1:0] $end
+$var reg 1 0 RegDest $end
+$var reg 1 1 RegReadB $end
+$var reg 1 2 RegWrite $end
+$var reg 1 3 DataWrite $end
+$var reg 1 4 ALUSrc2 $end
+$var reg 3 5 ALUop [2:0] $end
+$var reg 1 6 MemRd $end
+$var reg 1 7 MemWR $end
+$var reg 1 8 WBdata $end
+$var reg 1 9 EXTIN $end
+$var reg 1 : ExtOp $end
+$var reg 1 ; kill $end
+$upscope $end
+
+
+$scope module EXT $end
+$var reg 32 < ImmExt [31:0] $end
+$upscope $end
+
+
+$scope module RBsel $end
+$var parameter 32 = WIDTH [31:0] $end
+$upscope $end
+
+
+$scope module RF2 $end
+$var reg 32 > BusA [31:0] $end
+$var reg 32 ? BusB [31:0] $end
+$var reg 32 @ Busb [31:0] $end
+$var integer 32 A i $end
+$upscope $end
+
+
+$scope module RWsel $end
+$var parameter 32 B WIDTH [31:0] $end
+$upscope $end
+
+
+$scope module HU $end
+$var reg 1 C stall $end
+$upscope $end
+
+
+$scope module IDEX $end
+$var reg 32 D PC_out [31:0] $end
+$var reg 32 E PCplus1_out [31:0] $end
+$var reg 32 F BusA_out [31:0] $end
+$var reg 32 G BusB_out [31:0] $end
+$var reg 32 H ImmExt_out [31:0] $end
+$var reg 32 I Offset_out [31:0] $end
+$var reg 5 J Rs_out [4:0] $end
+$var reg 5 K Rt_out [4:0] $end
+$var reg 5 L Rd_out [4:0] $end
+$var reg 1 M DataWrite_out $end
+$var reg 1 N RegWrite_out $end
+$var reg 1 O MemRead_out $end
+$var reg 1 P MemWrite_out $end
+$var reg 1 Q WBdata_out $end
+$var reg 1 R ALUSrc_out $end
+$var reg 3 S ALUOp_out [2:0] $end
+$var reg 2 T PCsrc_out [1:0] $end
+$var reg 1 U kill_out $end
+$upscope $end
+
+
+$scope module FU $end
+$var reg 2 V ForwardA [1:0] $end
+$var reg 2 W ForwardB [1:0] $end
+$upscope $end
+
+
+$scope module ALUSrcMux $end
+$var parameter 32 X WIDTH [31:0] $end
+$upscope $end
+
+
+$scope module FMUXA $end
+$var reg 32 Y out [31:0] $end
+$upscope $end
+
+
+$scope module FMUXB $end
+$var reg 32 Z out [31:0] $end
+$upscope $end
+
+
+$scope module ALUu $end
+$var reg 32 [ ALU_result [31:0] $end
+$upscope $end
+
+
+$scope module EXMEM $end
+$var reg 32 \ ALUresult_out [31:0] $end
+$var reg 32 ] BusB_out [31:0] $end
+$var reg 32 ^ PCplus1_out [31:0] $end
+$var reg 5 _ Rd_out [4:0] $end
+$var reg 1 ` DataWrite_out $end
+$var reg 1 a RegWrite_out $end
+$var reg 1 b MemRead_out $end
+$var reg 1 c MemWrite_out $end
+$var reg 1 d WBdata_out $end
+$upscope $end
+
+
+$scope module DMEM $end
+$var reg 32 e Data_out [31:0] $end
+$var integer 32 f i $end
+$upscope $end
+
+
+$scope module WBMux $end
+$var parameter 32 g WIDTH [31:0] $end
+$upscope $end
+
+
+$scope module MEMWB $end
+$var reg 32 h Data_out [31:0] $end
+$var reg 32 i PCplus1_out [31:0] $end
+$var reg 5 j Rd_out [4:0] $end
+$var reg 1 k RegWrite_out $end
+$var reg 1 l DataWrite_out $end
+$upscope $end
+
+
+$scope module BusWMux $end
+$var parameter 32 m WIDTH [31:0] $end
+$upscope $end
+
+$upscope $end
+
+
+$scope task show_regs $end
+$var integer 32 n i $end
+$upscope $end
+
+
+$scope task show_dmem $end
+$var integer 32 o i $end
+$upscope $end
+
+$upscope $end
+
+$enddefinitions $end
+$dumpvars
+0!
+1"
+bx #
+b0 *
+b101 =
+b101 B
+b100000 X
+b100000 g
+b100000 m
+bx n
+bx o
+$end
+#5000
+1!
+#10000
+0!
+#15000
+1!
+#20000
+0!
+#25000
+1!
+0"
+b0 #
+#30000
+0!
+b1 #
+#35000
+1!
+#40000
+0!
+b10 #
+#45000
+1!
+#50000
+0!
+b11 #
+#55000
+1!
+#60000
+0!
+b100 #
+#65000
+1!
+#70000
+0!
+b101 #
+#75000
+1!
+#80000
+0!
+b10000 n
+b10000 o
+b110 #
+#85000
+1!
+#90000
+0!
+b111 #
+#95000
+1!
+#100000
+0!
+b1000 #
+#105000
+1!
+#110000
+0!
+b1001 #
+#115000
+1!
+#120000
+0!
+b1010 #
+#125000
+1!
+#130000
+0!
+b10000 n
+b10000 o
+b1011 #
+#135000
+1!
+#140000
+0!
+b1100 #
+#145000
+1!
+#150000
+0!
+b1101 #
+#155000
+1!
+#160000
+0!
+b1110 #
+#165000
+1!
+#170000
+0!
+b1111 #
+#175000
+1!
+#180000
+0!
+b10000 #
+#185000
+1!
+#190000
+0!
+b10001 #
+#195000
+1!
+#200000
+0!
+b10010 #
+#205000
+1!
+#210000
+0!
+b10011 #
+#215000
+1!
+#220000
+0!
+b10100 #
+#225000
+1!
+#230000
+0!
+b10000 n
+b10000 o
+b10101 #
+#235000
+1!
+#240000
+0!
+b10110 #
+#245000
+1!
+#250000
+0!
+b10111 #
+#255000
+1!
+#260000
+0!
+b11000 #
+#265000
+1!
+#270000
+0!
+b11001 #
+b10000 n
+b10000 o

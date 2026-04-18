@@ -1,0 +1,114 @@
+[Project]
+Current Flow=Multivendor
+VCS=0
+version=4
+Current Config=compile
+[Configurations]
+compile=pipline
+[Library]
+pipline=.\pipline\pipline.lib
+work=.\src\work\work.lib
+[$LibMap$]
+pipline=.
+Active_lib=
+work=.
+[Settings]
+FLOW_TYPE=HDL
+LANGUAGE=VERILOG
+REFRESH_FLOW=1
+FLOWTOOLS=ONLY_IMPL
+ON_SERVERFARM_SYNTH=0
+ON_SERVERFARM_IMPL=0
+ON_SERVERFARM_SIM=0
+fileopenfolder=C:\Users\HP\Desktop\project2\singleCycleDesign\src
+[IMPLEMENTATION]
+UCF=
+[folders]
+name0=ALINT-PRO Workspaces
+directory0=C:\Users\HP\Desktop\piplined_designe\pipline\
+extension0=alintws
+name1=Coverage Databases
+directory1=C:\Users\HP\Desktop\piplined_designe\pipline\
+extension1=acdb
+name2=Dll Libraries
+directory2=C:\Users\HP\Desktop\piplined_designe\pipline\
+extension2=dll
+name3=Event Lists
+directory3=C:\Users\HP\Desktop\piplined_designe\pipline\
+extension3=lst
+name4=HTML Files
+directory4=C:\Users\HP\Desktop\piplined_designe\pipline\
+extension4=htm;html
+name5=Log Files
+directory5=C:\Users\HP\Desktop\piplined_designe\pipline\
+extension5=log;htm;xml;txt
+name6=Matlab/Simulink Files
+directory6=C:\Users\HP\Desktop\piplined_designe\
+extension6=m;mdl;slx
+name7=Memory Files
+directory7=C:\Users\HP\Desktop\piplined_designe\pipline\
+extension7=mem;mif;hex
+name8=PDF Files
+directory8=C:\Users\HP\Desktop\piplined_designe\pipline\
+extension8=pdf
+name9=Profiler Databases
+directory9=C:\Users\HP\Desktop\piplined_designe\pipline\
+extension9=tbp
+name10=Script Files
+directory10=C:\Users\HP\Desktop\piplined_designe\pipline\
+extension10=do;tcl;pl
+name11=Waveform Files
+directory11=C:\Users\HP\Desktop\piplined_designe\pipline\
+extension11=asdb;awc;asdbc;asdbe
+[Files]
+/ALU.v=-1
+/control_unit.v=-1
+/DataMemory.v=-1
+/Extender.v=-1
+/InstructionMemory.v=-1
+/mux2x1.v=-1
+/pc_counter.v=-1
+/pcmux.v=-1
+/RegisterFile.v=-1
+/IF_ID.v=-1
+/ID_EX.v=-1
+/pipline_top.v=-1
+/EX_MEM.v=-1
+/ MEM_WB.v=-1
+/forwarding_unit.v=-1
+/tb_test.v=-1
+/Hazard unit.v=-1
+/pipline_top.v=-1
+/InstructionMemory.v=-1
+/forwarding_unit.v=-1
+/RegisterFile.v=-1
+/pc_counter.v=-1
+/IF_ID.v=-1
+[Files.Data]
+.\src\ALU.v=Verilog Source Code
+.\src\control_unit.v=Verilog Source Code
+.\src\DataMemory.v=Verilog Source Code
+.\src\Extender.v=Verilog Source Code
+.\src\InstructionMemory.v=Verilog Source Code
+.\src\mux2x1.v=Verilog Source Code
+.\src\pc_counter.v=Verilog Source Code
+.\src\pcmux.v=Verilog Source Code
+.\src\RegisterFile.v=Verilog Source Code
+.\src\IF_ID.v=Verilog Source Code
+.\src\ID_EX.v=Verilog Source Code
+.\src\pipline_top.v=Verilog Source Code
+.\src\EX_MEM.v=Verilog Source Code
+.\src\ MEM_WB.v=Verilog Source Code
+.\src\forwarding_unit.v=Verilog Source Code
+.\src\tb_test.v=Verilog Source Code
+.\src\Hazard unit.v=Verilog Source Code
+.\src\pipline_top.v=Verilog Source Code
+.\src\InstructionMemory.v=Verilog Source Code
+.\src\forwarding_unit.v=Verilog Source Code
+.\src\RegisterFile.v=Verilog Source Code
+.\src\pc_counter.v=Verilog Source Code
+.\src\IF_ID.v=Verilog Source Code
+[HierarchyViewer]
+HierarchyInformation=
+ShowHide=ShowTopLevel
+Selected=

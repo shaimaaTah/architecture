@@ -1,0 +1,19 @@
+[Files List]
+C:/Aldec/Active-HDL-Student-Edition/vlib/std/src/standard.vhd=S
+C:/Users/HP/Desktop/piplined_designe/pipline/src/mux2x1.v=S
+C:/Users/HP/Desktop/piplined_designe/pipline/src/ MEM_WB.v=S
+C:/Users/HP/Desktop/piplined_designe/pipline/src/DataMemory.v=S
+C:/Users/HP/Desktop/piplined_designe/pipline/src/EX_MEM.v=S
+C:/Users/HP/Desktop/piplined_designe/pipline/src/ALU.v=S
+C:/Users/HP/Desktop/piplined_designe/pipline/src/pcmux.v=S
+C:/Users/HP/Desktop/piplined_designe/pipline/src/forwarding_unit.v=S
+C:/Users/HP/Desktop/piplined_designe/pipline/src/ID_EX.v=S
+C:/Users/HP/Desktop/piplined_designe/pipline/src/Hazard unit.v=S
+C:/Users/HP/Desktop/piplined_designe/pipline/src/RegisterFile.v=S
+C:/Users/HP/Desktop/piplined_designe/pipline/src/Extender.v=S
+C:/Users/HP/Desktop/piplined_designe/pipline/src/control_unit.v=S
+C:/Users/HP/Desktop/piplined_designe/pipline/src/IF_ID.v=S
+C:/Users/HP/Desktop/piplined_designe/pipline/src/InstructionMemory.v=S
+C:/Users/HP/Desktop/piplined_designe/pipline/src/pc_counter.v=S
+C:/Users/HP/Desktop/piplined_designe/pipline/src/pipline_top.v=S
+C:/Users/HP/Desktop/piplined_designe/pipline/src/tb_test.v=S

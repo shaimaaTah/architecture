@@ -1,0 +1,17 @@
+.\src\ALU.v
+.\src\control_unit.v
+.\src\DataMemory.v
+.\src\Extender.v
+.\src\InstructionMemory.v
+.\src\mux2x1.v
+.\src\pc_counter.v
+.\src\pcmux.v
+.\src\RegisterFile.v
+.\src\IF_ID.v
+.\src\ID_EX.v
+.\src\pipline_top.v
+.\src\EX_MEM.v
+.\src\ MEM_WB.v
+.\src\forwarding_unit.v
+.\src\tb_test.v
+.\src\Hazard unit.v

@@ -1,0 +1,246 @@
+timestamp=1767227720808
+
+[~A]
+C:/Users/HP/Desktop/piplined_designe/pipline/src/ALU.v_control_unit.v_DataMemory.v_Extender.v_InstructionMemory.v_mux2x1.v_pc_counter.v_pcmux.v_RegisterFile.v_IF_ID.v_ID_EX.v_pipline_top.v_EX_MEM.v_ MEM_WB.v_forwarding_unit.v_tb_pipeline_top.v=0*462992*471452
+C:/Users/HP/Desktop/piplined_designe/pipline/src/ALU.v_control_unit.v_DataMemory.v_Extender.v_InstructionMemory.v_mux2x1.v_pc_counter.v_pcmux.v_RegisterFile.v_IF_ID.v_ID_EX.v_pipline_top.v_EX_MEM.v_ MEM_WB.v_forwarding_unit.v_tb_test.v_Hazard unit.v=0*1900365*1908863
+C:/Users/HP/Desktop/piplined_designe/pipline/src/ALU.v_control_unit.v_cpu_top.v_cpu_top_tb.v_DataMemory.v_Extender.v_InstructionMemory.v_mux2x1.v_pc_counter.v_pcmux.v_RegisterFile.v=0*3142*8420
+C:/Users/HP/Desktop/piplined_designe/pipline/src/ALU.v_control_unit.v_cpu_top.v_cpu_top_tb.v_DataMemory.v_Extender.v_InstructionMemory.v_mux2x1.v_pc_counter.v_pcmux.v_RegisterFile.v_IF_ID.v_ID_EX.v_pipline_top.v_EX_MEM.v_ MEM_WB.v_forwarding_unit.v=0*84111*93120
+C:/Users/HP/Desktop/piplined_designe/pipline/src/ALU.v_control_unit.v_cpu_top.v_cpu_top_tb.v_DataMemory.v_Extender.v_InstructionMemory.v_mux2x1.v_pc_counter.v_pcmux.v_RegisterFile.v_IF_ID.v_ID_EX.v_pipline_top.v_EX_MEM.v_ MEM_WB.v_forwarding_unit.v_tb_pipeline_top.v=0*102516*113832
+C:/Users/HP/Desktop/piplined_designe/pipline/src/ALU.v_control_unit.v_cpu_top_tb.v_DataMemory.v_Extender.v_InstructionMemory.v_mux2x1.v_pc_counter.v_pcmux.v_RegisterFile.v_IF_ID.v_ID_EX.v_pipline_top.v_EX_MEM.v_ MEM_WB.v_forwarding_unit.v_tb_pipeline_top.v=0*156644*167342
+C:/Users/HP/Desktop/piplined_designe/pipline/src/DataMemory.v=0*696956*697617
+C:/Users/HP/Desktop/piplined_designe/pipline/src/EX_MEM.v=0*353540*354309
+C:/Users/HP/Desktop/piplined_designe/pipline/src/ID_EX.v=0*602172*603277
+C:/Users/HP/Desktop/piplined_designe/pipline/src/IF_ID.v=0*62632*63272
+C:/Users/HP/Desktop/piplined_designe/pipline/src/InstructionMemory.v=0*1671147*1671879
+C:/Users/HP/Desktop/piplined_designe/pipline/src/RegisterFile.v=0*485519*486454
+C:/Users/HP/Desktop/piplined_designe/pipline/src/control_unit.v=0*604607*605847
+C:/Users/HP/Desktop/piplined_designe/pipline/src/cpu_top.v=0*94650*96349
+C:/Users/HP/Desktop/piplined_designe/pipline/src/forwarding_unit.v=0*475275*476021
+C:/Users/HP/Desktop/piplined_designe/pipline/src/pipline_top.v=0*713252*716411
+C:/Users/HP/Desktop/piplined_designe/pipline/src/tb_pipeline_top.v=0*482553*484260
+C:/Users/HP/Desktop/piplined_designe/pipline/src/tb_test.v=0*635646*636432
+LastVerilogToplevel=tb_test
+ModifyID=172
+Version=74
+
+[~MFT]
+0=22|0pipline.mgf|1908863|1128191
+1=36|1pipline.mgf|5753775|5687000
+3=72|3pipline.mgf|3903757|3830441
+
+[$root]
+A/$root=22|||1*5709791
+BinW64/$root=3*3875150
+SLP=3*3875265
+Version=15.0.261.9132 (Windows64)|0000000b789cd3f53752d02d2e33ca3634070010af02ea|c73a565f2ade592f8ac1c68f484c9216f322e26368757b54e8b6f8e28f3c7444
+
+[ALU]
+A/ALU=22|../src/ALU.v|4|1*5710245
+BinW64/ALU=3*3875333
+R=../src/ALU.v|4
+SLP=3*3876184
+Version=15.0.261.9132 (Windows64)|0000000b789cd3f53752d02d2e33ca3634070010af02ea|b3eb40c25b2a3c0379c7730185183eec6e4981bbf6146ebe64fd9c99527d2a2a
+
+[DataMemory]
+A/DataMemory=22|../src/DataMemory.v|1|1*5714618
+BinW64/DataMemory=3*3880297
+R=../src/DataMemory.v|1
+SLP=3*3881439
+Version=15.0.261.9132 (Windows64)|0000000b789cd3f53752d02d2e33ca3634070010af02ea|ab5b04ae54b0797c38b8547f936232d99426d89c50ff4379bf89bab4c639842d5f33133904e7552ef93975036ddd2fff
+
+[EX_MEM]
+A/EX_MEM=22|../src/EX_MEM.v|4|1*5749264
+BinW64/EX_MEM=3*3899505
+R=../src/EX_MEM.v|4
+SLP=3*3900286
+Version=15.0.261.9132 (Windows64)|0000000b789cd3f53752d02d2e33ca3634070010af02ea|43d35b59784bc6cf4cebe586776e7035e0c671298f029bd911f1a8773a345539
+
+[Extender]
+A/Extender=22|../src/Extender.v|4|1*5716486
+BinW64/Extender=3*3882249
+R=../src/Extender.v|4
+SLP=3*3883083
+Version=15.0.261.9132 (Windows64)|0000000b789cd3f53752d02d2e33ca3634070010af02ea|a261af10a9c686e7aecc5c2773f178128e9d9588c4ff5cca4594dc3e49d761f7e3258fc48c6ec1a15b2f53b74c237c50
+
+[ID_EX]
+A/ID_EX=22|../src/ID_EX.v|5|1*5728089
+BinW64/ID_EX=3*3893071
+R=../src/ID_EX.v|5
+SLP=3*3894232
+Version=15.0.261.9132 (Windows64)|0000000b789cd3f53752d02d2e33ca3634070010af02ea|bd10c1779e81bbbc843a8819881a1cecb44e91a33880eb6a3eebdfc7cfd8f9a8
+
+[IF_ID]
+A/IF_ID=22|../src/IF_ID.v|4|1*5726218
+BinW64/IF_ID=3*3892078
+R=../src/IF_ID.v|4
+SLP=3*3892693
+Version=15.0.261.9132 (Windows64)|0000000b789cd3f53752d02d2e33ca3634070010af02ea|a129e128553cf383a30da3e0968e1bcb0bae31e4970625420d4e242918d0352d
+
+[InstructionMemory]
+A/InstructionMemory=22|../src/InstructionMemory.v|1|1*5717756
+BinW64/InstructionMemory=3*3883457
+R=../src/InstructionMemory.v|1
+SLP=3*3884366
+Version=15.0.261.9132 (Windows64)|0000000b789cd3f53752d02d2e33ca3634070010af02ea|b86a443a1d82ec234d09f8a4c7b8cd6b46404b5c54a2301d05949f8e3043a720d313f699f82fa9ff840fa2011fe4478f
+
+[MEM_WB]
+A/MEM_WB=22|../src/ MEM_WB.v|4|1*5751835
+BinW64/MEM_WB=3*3900824
+R=../src/ MEM_WB.v|4
+SLP=3*3901484
+Version=15.0.261.9132 (Windows64)|0000000b789cd3f53752d02d2e33ca3634070010af02ea|39bae0a70df0b8bb15d6b08784945e23c384de551fbc49edd2b7552574ee24ab
+
+[RegisterFile]
+A/RegisterFile=22|../src/RegisterFile.v|5|1*5723876
+BinW64/RegisterFile=3*3889432
+R=../src/RegisterFile.v|5
+SLP=3*3890999
+Version=15.0.261.9132 (Windows64)|0000000b789cd3f53752d02d2e33ca3634070010af02ea|22f74543ade67d85359ca455f1aa161036d96cbaa54bbfe1fa4f47ec71d76429a0a47ce0ce3050500e774ac65a3ba105
+
+[control_unit]
+A/control_unit=22|../src/control_unit.v|8|1*5711373
+BinW64/control_unit=3*3876559
+R=../src/control_unit.v|8
+SLP=3*3878587
+Version=15.0.261.9132 (Windows64)|0000000b789cd3f53752d02d2e33ca3634070010af02ea|62cdd31518126521df66462af92a6d2b711b818d9a1b2ffa542e7c475ffbd8988ae538aac5c79a90cd4a17ab37934450
+
+[cpu_top]
+A/cpu_top=22|../src/cpu_top.v|1|1*309356
+BinW64/cpu_top=3*186538
+R=../src/cpu_top.v|1
+SLP=3*187179
+Version=15.0.261.9132 (Windows64)|0000000b789cd3f53752d02d2e33ca3634070010af02ea|e32dea686e0093cbbbc8a92fac3b07ad26527262ddaa47cb266f3a3c4d9b973ae7da00592cdaa50e1722d6d2c840dd82
+
+[cpu_top_tb]
+A/cpu_top_tb=22|../src/tb_test.v|3|1*1610469
+BinW64/cpu_top_tb=3*1274220
+R=../src/tb_test.v|3
+SLP=3*1275580
+Version=15.0.261.9132 (Windows64)|0000000b789cd3f53752d02d2e33ca3634070010af02ea|e74af6565ebf7d885f436c918669bda4e957b6cc8f3bd90818906d224b5d9ce3940c59fd734ba956329a673a95b32863
+
+[forwarding_unit]
+A/forwarding_unit=22|../src/forwarding_unit.v|8|1*5747622
+BinW64/forwarding_unit=3*3897789
+R=../src/forwarding_unit.v|8
+SLP=3*3898832
+Version=15.0.261.9132 (Windows64)|0000000b789cd3f53752d02d2e33ca3634070010af02ea|328a07317e14146018e74e2bc5bc36b8c278426d76dd742b6c555b041bfaae322ba2659be592e9358672cfb330d09206
+
+[hazard_unit]
+A/hazard_unit=22|../src/Hazard unit.v|1|1*5746556
+BinW64/hazard_unit=3*3896846
+R=../src/Hazard unit.v|1
+SLP=3*3897497
+Version=15.0.261.9132 (Windows64)|0000000b789cd3f53752d02d2e33ca3634070010af02ea|1a6d0e0e58b7b7e17246d3611ce78de1951d930c67cccea23e7dfab7c82dde4c7d1bc6eef124e8052176565f65e59815
+
+[mux2x1]
+A/mux2x1=22|../src/mux2x1.v|4|1*5719262
+BinW64/mux2x1=3*3884995
+R=../src/mux2x1.v|4
+SLP=3*3886469
+Version=15.0.261.9132 (Windows64)|0000000b789cd3f53752d02d2e33ca3634070010af02ea|269c48f88c4a6630b0dac62e83881d976bbb51d21f39514905c319c0b1e39bb0
+
+[pc_counter]
+A/pc_counter=22|../src/pc_counter.v|1|1*5720467
+BinW64/pc_counter=3*3886652
+R=../src/pc_counter.v|1
+SLP=3*3887897
+Version=15.0.261.9132 (Windows64)|0000000b789cd3f53752d02d2e33ca3634070010af02ea|82abef75241c13852ad866f08ac5f6e37dc700ee998509c76922b234aca0205dc0a6bb5e7b41d3f6c56ea26568b79176
+
+[pcmux]
+A/pcmux=22|../src/pcmux.v|6|1*5722578
+BinW64/pcmux=3*3888412
+R=../src/pcmux.v|6
+SLP=3*3889077
+Version=15.0.261.9132 (Windows64)|0000000b789cd3f53752d02d2e33ca3634070010af02ea|c50057c1cc908d6d6bf2e79cccabc5dbfea1dbd384a8a7b99defffcc891df95f
+
+[pipline_top]
+A/pipline_top=22|../src/pipline_top.v|7|1*5732410
+BinW64/pipline_top=3*3895267
+R=../src/pipline_top.v|7
+SLP=3*3896112
+Version=15.0.261.9132 (Windows64)|0000000b789cd3f53752d02d2e33ca3634070010af02ea|6d176ad1e90ffe7b1a72819a77b378f2bf35f7bf592cc76be7e315f0b1c7ea97fccde87b1a4a10c67ca1498b8ca1e48b
+
+[tb_pipeline_minimal]
+A/tb_pipeline_minimal=22|../src/tb_pipeline_top.v|248|1*1131042
+BinW64/tb_pipeline_minimal=3*866224
+R=../src/tb_pipeline_top.v|248
+SLP=3*867426
+Version=15.0.261.9132 (Windows64)|0000000b789cd3f53752d02d2e33ca3634070010af02ea|e24ad8b32dc34a99a9b626d38593c0948a72ac0ba90f376d6df9a219eb5113e8a214d22eefa5d8c6b9310f896b9a9bb5
+
+[tb_pipeline_processor]
+A/tb_pipeline_processor=22|../src/tb_pipeline_top.v|3|1*1386882
+BinW64/tb_pipeline_processor=3*1050342
+R=../src/tb_pipeline_top.v|3
+SLP=3*1057691
+Version=15.0.261.9132 (Windows64)|0000000b789cd3f53752d02d2e33ca3634070010af02ea|a5dde6c2322f85c631ed18a20ab48453a5cf03884fafa899549cac30d52f66da5ab84510ade65409eab9ae70d15a742d
+
+[tb_pipeline_specific_tests]
+A/tb_pipeline_specific_tests=22|../src/tb_pipeline_top.v|185|1*658690
+BinW64/tb_pipeline_specific_tests=3*488265
+R=../src/tb_pipeline_top.v|185
+SLP=3*490930
+Version=15.0.261.9132 (Windows64)|0000000b789cd3f53752d02d2e33ca3634070010af02ea|a5dde6c2322f85c631ed18a20ab4845375dacfd449a60ccd1ddbbd0b46ddbb919e9241031a5c5a04c64588663bf9aa8381acef4528e8e7243ca733c8d01c3332
+
+[tb_pipeline_top]
+A/tb_pipeline_top=22|../src/tb_pipeline_top.v|3|1*1390296
+BinW64/tb_pipeline_top=3*1060968
+R=../src/tb_pipeline_top.v|3
+SLP=3*1068306
+Version=15.0.261.9132 (Windows64)|0000000b789cd3f53752d02d2e33ca3634070010af02ea|a5dde6c2322f85c631ed18a20ab4845357d39e28715e4260737f54badc2f14466eb98d5d7ccc5a90e25d195332f4e521
+
+[tb_pipeline_verification]
+A/tb_pipeline_verification=22|../src/tb_pipeline_top.v|151|1*1129529
+BinW64/tb_pipeline_verification=3*862221
+R=../src/tb_pipeline_top.v|151
+SLP=3*864362
+Version=15.0.261.9132 (Windows64)|0000000b789cd3f53752d02d2e33ca3634070010af02ea|a5dde6c2322f85c631ed18a20ab484536842d774555de23b668835c631917bac7e4a9b873af1c71ea43d41233f466485cef273b492b75800c33e4b732c586cc5
+
+[tb_pipelined_top]
+A/tb_pipelined_top=22|../src/tb_pipeline_top.v|3|1*798581
+BinW64/tb_pipelined_top=3*596758
+R=../src/tb_pipeline_top.v|3
+SLP=3*602154
+Version=15.0.261.9132 (Windows64)|0000000b789cd3f53752d02d2e33ca3634070010af02ea|6ff4bdfed5c1a3602e548b79e474662ffccbff02e85a6860d5a66483c0ee6dea5ca807d2ddbc73c44f2bf251ab9e7687
+
+[tb_simple]
+A/tb_simple=22|../src/tb_test.v|3|1*1596466
+BinW64/tb_simple=3*1228908
+R=../src/tb_test.v|3
+SLP=3*1230972
+Version=15.0.261.9132 (Windows64)|0000000b789cd3f53752d02d2e33ca3634070010af02ea|07fa2de0d0359a91264889f11755541618796be1c5367029fe50f9a304d138668e56d58e13dc030e47bf6c39e381f1e5
+
+[tb_test]
+A/tb_test=22|../src/tb_test.v|3|1*5753775
+BinW64/tb_test=3*3901891
+R=../src/tb_test.v|3
+SLP=3*3903757
+Version=15.0.261.9132 (Windows64)|0000000b789cd3f53752d02d2e33ca3634070010af02ea|b96bdf41ebb4e56831d62d30505d7cf626527262ddaa47cb266f3a3c4d9b973a444f13c96357795e5a1905e0bbafc7d4
+
+[~U]
+$root=12|0*1894876|
+ALU=12|0*1895490|
+DataMemory=12|0*1896042|
+EX_MEM=12|0*1899435|
+Extender=12|0*1896285|
+ID_EX=12|0*1898049|
+IF_ID=12|0*1897751|
+InstructionMemory=12|0*1896530|
+MEM_WB=12|0*1899789|
+RegisterFile=12|0*1897476|
+control_unit=12|0*1895703|
+cpu_top=12|0*97740|
+cpu_top_tb=12|0*570362||0x10
+forwarding_unit=12|0*1899143|
+hazard_unit=12|0*1898902|
+mux2x1=12|0*1896747|
+pc_counter=12|0*1896980|
+pcmux=12|0*1897252|
+pipline_top=12|0*1898525|
+tb_pipeline_minimal=12|0*376722||0x10
+tb_pipeline_processor=12|0*479181||0x10
+tb_pipeline_specific_tests=12|0*209436||0x10
+tb_pipeline_top=12|0*482211||0x10
+tb_pipeline_verification=12|0*376413||0x10
+tb_pipelined_top=12|0*266496||0x10
+tb_simple=12|0*559749||0x10
+tb_test=12|0*1900079||0x10

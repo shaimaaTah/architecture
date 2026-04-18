@@ -1,0 +1,36 @@
+# ELBREAD: Elaboration process.
+# ELBREAD: Warning: ELBREAD_0049 The "pipline_top" design unit does not have a time unit/precision defined but other design units do.
+# ELBREAD: Warning: ELBREAD_0049 The "pc_counter" design unit does not have a time unit/precision defined but other design units do.
+# ELBREAD: Warning: ELBREAD_0049 The "InstructionMemory" design unit does not have a time unit/precision defined but other design units do.
+# ELBREAD: Warning: ELBREAD_0049 The "IF_ID" design unit does not have a time unit/precision defined but other design units do.
+# ELBREAD: Warning: ELBREAD_0049 The "control_unit" design unit does not have a time unit/precision defined but other design units do.
+# ELBREAD: Warning: ELBREAD_0049 The "Extender" design unit does not have a time unit/precision defined but other design units do.
+# ELBREAD: Warning: ELBREAD_0049 The "mux2x1" design unit does not have a time unit/precision defined but other design units do.
+# ELBREAD: Warning: ELBREAD_0049 The "RegisterFile" design unit does not have a time unit/precision defined but other design units do.
+# ELBREAD: Warning: ELBREAD_0049 The "ID_EX" design unit does not have a time unit/precision defined but other design units do.
+# ELBREAD: Warning: ELBREAD_0049 The "forwarding_unit" design unit does not have a time unit/precision defined but other design units do.
+# ELBREAD: Warning: ELBREAD_0049 The "pcmux" design unit does not have a time unit/precision defined but other design units do.
+# ELBREAD: Warning: ELBREAD_0049 The "ALU" design unit does not have a time unit/precision defined but other design units do.
+# ELBREAD: Warning: ELBREAD_0049 The "EX_MEM" design unit does not have a time unit/precision defined but other design units do.
+# ELBREAD: Warning: ELBREAD_0049 The "DataMemory" design unit does not have a time unit/precision defined but other design units do.
+# ELBREAD: Warning: ELBREAD_0049 The "MEM_WB" design unit does not have a time unit/precision defined but other design units do.
+# ELBREAD: Elaboration time 0.0 [s].
+alog -O2 -sve -msg 5 -sv2k17 -work pipline $dsn/src/ALU.v $dsn/src/control_unit.v $dsn/src/DataMemory.v $dsn/src/Extender.v $dsn/src/InstructionMemory.v $dsn/src/mux2x1.v $dsn/src/pc_counter.v $dsn/src/pcmux.v $dsn/src/RegisterFile.v $dsn/src/IF_ID.v $dsn/src/ID_EX.v $dsn/src/pipline_top.v $dsn/src/EX_MEM.v "$dsn/src/ MEM_WB.v" $dsn/src/forwarding_unit.v $dsn/src/tb_test.v "$dsn/src/Hazard unit.v"
+# Error: VCP1010 Cannot find source file: C:/Users/HP/Desktop/piplined_designe/pipline/src/Hazard unit.v
+# Error: VCP1010 Cannot find source file: C:/Users/HP/Desktop/piplined_designe/pipline/src/tb_test.v
+# Error: VCP1010 Cannot find source file: C:/Users/HP/Desktop/piplined_designe/pipline/src/forwarding_unit.v
+# Error: VCP1010 Cannot find source file: C:/Users/HP/Desktop/piplined_designe/pipline/src/ MEM_WB.v
+# Error: VCP1010 Cannot find source file: C:/Users/HP/Desktop/piplined_designe/pipline/src/EX_MEM.v
+# Error: VCP1010 Cannot find source file: C:/Users/HP/Desktop/piplined_designe/pipline/src/pipline_top.v
+# Error: VCP1010 Cannot find source file: C:/Users/HP/Desktop/piplined_designe/pipline/src/ID_EX.v
+# Error: VCP1010 Cannot find source file: C:/Users/HP/Desktop/piplined_designe/pipline/src/IF_ID.v
+# Error: VCP1010 Cannot find source file: C:/Users/HP/Desktop/piplined_designe/pipline/src/RegisterFile.v
+# Error: VCP1010 Cannot find source file: C:/Users/HP/Desktop/piplined_designe/pipline/src/pcmux.v
+# Error: VCP1010 Cannot find source file: C:/Users/HP/Desktop/piplined_designe/pipline/src/pc_counter.v
+# Error: VCP1010 Cannot find source file: C:/Users/HP/Desktop/piplined_designe/pipline/src/mux2x1.v
+# Error: VCP1010 Cannot find source file: C:/Users/HP/Desktop/piplined_designe/pipline/src/InstructionMemory.v
+# Error: VCP1010 Cannot find source file: C:/Users/HP/Desktop/piplined_designe/pipline/src/Extender.v
+# Error: VCP1010 Cannot find source file: C:/Users/HP/Desktop/piplined_designe/pipline/src/DataMemory.v
+# Error: VCP1010 Cannot find source file: C:/Users/HP/Desktop/piplined_designe/pipline/src/control_unit.v
+# Error: VCP1010 Cannot find source file: C:/Users/HP/Desktop/piplined_designe/pipline/src/ALU.v
+# Compile failure 17 Errors 0 Warnings  Analysis time: 0[s].
